@@ -1,0 +1,174 @@
+{
+ "n_inicial": 1065274,
+ "faltantes": {
+  "departamento": 0,
+  "provincia": 0,
+  "distrito": 0,
+  "localidad": 123635,
+  "enfermedad": 0,
+  "ano": 0,
+  "semana": 0,
+  "diagnostic": 0,
+  "tipo_dx": 0,
+  "diresa": 23,
+  "ubigeo": 0,
+  "localcod": 149652,
+  "edad": 0,
+  "tipo_edad": 0,
+  "sexo": 0
+ },
+ "duplicados": 149433,
+ "edad_invalida": 14,
+ "n_final_edad": 1065260,
+ "n_sin_dup": 915841,
+ "n_total_final": 1065274,
+ "confirmados": 955112,
+ "probables": 110162,
+ "sexo": {
+  "F": 572211,
+  "M": 493063
+ },
+ "gravedad": {
+  "Sin signos de alarma": 944670,
+  "Con signos de alarma": 116407,
+  "Grave": 4197
+ },
+ "max_sem_2025": 53,
+ "por_ano": {
+  "2000": 5557,
+  "2001": 23526,
+  "2002": 8086,
+  "2003": 3349,
+  "2004": 9547,
+  "2005": 5640,
+  "2006": 4022,
+  "2007": 6344,
+  "2008": 12824,
+  "2009": 13407,
+  "2010": 16842,
+  "2011": 28084,
+  "2012": 28505,
+  "2013": 13091,
+  "2014": 17234,
+  "2015": 35816,
+  "2016": 25160,
+  "2017": 68290,
+  "2018": 4698,
+  "2019": 15287,
+  "2020": 47932,
+  "2021": 44791,
+  "2022": 63217,
+  "2023": 256641,
+  "2024": 271531,
+  "2025": 35853
+ },
+ "media_anual": 40972.07692307692,
+ "mediana_anual": 17038.0,
+ "desv_anual": 68089.83805527698,
+ "pico_ano": 2024,
+ "pico_n": 271531,
+ "pct_2023_24": 49.580859009043685,
+ "n_2023_24": 528172,
+ "top_dep": {
+  "PIURA": 239078,
+  "LIMA": 124514,
+  "LORETO": 113186,
+  "LA LIBERTAD": 101018,
+  "ICA": 69132,
+  "LAMBAYEQUE": 57061,
+  "SAN MARTIN": 56385,
+  "UCAYALI": 53650,
+  "TUMBES": 46532,
+  "ANCASH": 37680
+ },
+ "n_dep": 23,
+ "pct_top3": 44.756372538896095,
+ "pct_top5": 60.72878902517099,
+ "edad": {
+  "media": 30.492549283528614,
+  "mediana": 28.0,
+  "desv": 19.000450750972224,
+  "q1": 15.0,
+  "q3": 43.0
+ },
+ "grupo_edad": {
+  "0-4": 48824,
+  "5-11": 127941,
+  "12-17": 146794,
+  "18-29": 247616,
+  "30-59": 401017,
+  "60 o más": 93068
+ },
+ "sev_edad": {
+  "0-4": {
+   "Con signos de alarma": 5737,
+   "Grave": 239,
+   "Sin signos de alarma": 42848,
+   "pct_alarma_grave": 12.24,
+   "pct_grave": 0.49
+  },
+  "5-11": {
+   "Con signos de alarma": 17056,
+   "Grave": 433,
+   "Sin signos de alarma": 110452,
+   "pct_alarma_grave": 13.67,
+   "pct_grave": 0.34
+  },
+  "12-17": {
+   "Con signos de alarma": 17402,
+   "Grave": 455,
+   "Sin signos de alarma": 128937,
+   "pct_alarma_grave": 12.16,
+   "pct_grave": 0.31
+  },
+  "18-29": {
+   "Con signos de alarma": 27116,
+   "Grave": 802,
+   "Sin signos de alarma": 219698,
+   "pct_alarma_grave": 11.27,
+   "pct_grave": 0.32
+  },
+  "30-59": {
+   "Con signos de alarma": 39078,
+   "Grave": 1382,
+   "Sin signos de alarma": 360557,
+   "pct_alarma_grave": 10.09,
+   "pct_grave": 0.34
+  },
+  "60 o más": {
+   "Con signos de alarma": 10015,
+   "Grave": 886,
+   "Sin signos de alarma": 82167,
+   "pct_alarma_grave": 11.71,
+   "pct_grave": 0.95
+  }
+ },
+ "sem_pico": 16,
+ "sem_pico_n": 51401,
+ "sem_pico_sin2324": 16,
+ "trimestres": {
+  "S1-13": 30.6,
+  "S14-26": 46.3,
+  "S27-39": 10.7,
+  "S40-53": 12.4
+ },
+ "top_dep_sin_dup": {
+  "PIURA": 213580,
+  "LIMA": 98850,
+  "LORETO": 95563,
+  "LA LIBERTAD": 73499,
+  "ICA": 57562
+ },
+ "pico_sin_dup": 2023,
+ "top_dep_2324": {
+  "LIMA": 118599,
+  "PIURA": 111550,
+  "LA LIBERTAD": 76433,
+  "ICA": 47296,
+  "LAMBAYEQUE": 40765
+ },
+ "piura_pct": 22.442864464917005,
+ "lima_2324": 118599,
+ "pct_f": 53.71491278300231,
+ "pct_alarma_grave_total": 11.321406511376415
+}
